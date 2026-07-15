@@ -1,0 +1,12 @@
+# Core (required)
+Pillow>=9
+numpy>=1.21
+soundfile>=0.12
+
+# Voices
+gtts>=2.3            # online voices (EN accents, Chinese, RU fallback)
+# torch>=2.0         # Silero RU offline neural (uncomment to enable)
+# Piper (EN Ryan) is a standalone binary + .onnx model, see README
+
+# Screenshot capture (optional)
+# playwright>=1.40   # then: playwright install chromium

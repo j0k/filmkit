@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# render artifacts inside workspaces
+**/out/*.mp4
+**/voice/*.wav
+**/_work/
+films/*/assets/*.png
+
+# scratch
+*.mp3
+/tmp/
+.DS_Store

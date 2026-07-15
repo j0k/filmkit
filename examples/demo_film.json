@@ -1,0 +1,28 @@
+{
+  "title": "FilmKit demo",
+  "voice": "silero:xenia",
+  "music": "calm",
+  "fps": 30,
+  "captions": true,
+  "output": "demo.mp4",
+  "scenes": [
+    {
+      "shot": "welcome.png",
+      "title": "Welcome",
+      "text": "This is FilmKit. Point the cursor, click, and highlight — all from a single film.json.",
+      "actions": [
+        { "type": "point",     "at": [640, 90, 0, 0], "dur": 1.6 },
+        { "type": "highlight", "at": [180, 300, 320, 56] }
+      ]
+    },
+    {
+      "shot": "action.png",
+      "title": "Do something",
+      "text": "Describe the idea, then press the button — the mouse glides over and clicks.",
+      "actions": [
+        { "type": "point", "at": [300, 200, 0, 0] },
+        { "type": "click", "at": [140, 560, 150, 44] }
+      ]
+    }
+  ]
+}

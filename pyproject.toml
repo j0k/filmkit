@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "filmkit"
+version = "0.1.0"
+description = "Turn screenshots into narrated, cursor-animated explainer videos."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yuri Konoplev" }]
+keywords = ["video", "tts", "screencast", "tutorial", "explainer", "ffmpeg"]
+dependencies = ["Pillow>=9", "numpy>=1.21", "soundfile>=0.12"]
+
+[project.optional-dependencies]
+gtts = ["gtts>=2.3"]
+silero = ["torch>=2.0"]
+capture = ["playwright>=1.40"]
+
+[project.urls]
+Repository = "https://github.com/j0k/filmkit"
+
+[tool.setuptools]
+packages = ["filmkit"]
