@@ -1,5 +1,7 @@
 # FilmKit 🎬
 
+**🌐 English · [Русский](README_RU.md)**
+
 **Turn screenshots into narrated, cursor-animated explainer videos — no video editor, no code.**
 
 FilmKit takes a folder of screenshots and a single `film.json` describing the scenes,
